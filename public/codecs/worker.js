@@ -8,30 +8,45 @@ import {
   ERROR_IMPORT_FAILURE,
 } from "./errors.js";
 let ffmpeg;
+const toSafeSameOriginURL = (rawURL) => {
+  try {
+    const url = new URL(rawURL, self.location.href);
+    const isHttp = url.protocol === "http:" || url.protocol === "https:";
+    if (!isHttp || url.origin !== self.location.origin) {
+      throw new Error("Untrusted URL");
+    }
+    return url.href;
+  } catch {
+    throw ERROR_IMPORT_FAILURE;
+  }
+};
+
 const load = async ({
   coreURL: _coreURL,
   wasmURL: _wasmURL,
   workerURL: _workerURL,
 }) => {
   const first = !ffmpeg;
+  let coreURL = toSafeSameOriginURL(_coreURL || CORE_URL);
   try {
-    if (!_coreURL) _coreURL = CORE_URL;
     // when web worker type is `classic`.
-    importScripts(_coreURL);
+    importScripts(coreURL);
   } catch {
-    if (!_coreURL || _coreURL === CORE_URL)
-      _coreURL = CORE_URL.replace("/umd/", "/esm/");
+    if (!_coreURL || _coreURL === CORE_URL) {
+      coreURL = toSafeSameOriginURL(CORE_URL.replace("/umd/", "/esm/"));
+    }
     // when web worker type is `module`.
-    self.createFFmpegCore = (await import(/* @vite-ignore */ _coreURL)).default;
+    self.createFFmpegCore = (await import(/* @vite-ignore */ coreURL)).default;
     if (!self.createFFmpegCore) {
       throw ERROR_IMPORT_FAILURE;
     }
   }
-  const coreURL = _coreURL;
-  const wasmURL = _wasmURL ? _wasmURL : _coreURL.replace(/.js$/g, ".wasm");
+  const wasmURL = _wasmURL
+    ? toSafeSameOriginURL(_wasmURL)
+    : coreURL.replace(/.js$/g, ".wasm");
   const workerURL = _workerURL
-    ? _workerURL
-    : _coreURL.replace(/.js$/g, ".worker.js");
+    ? toSafeSameOriginURL(_workerURL)
+    : coreURL.replace(/.js$/g, ".worker.js");
   ffmpeg = await self.createFFmpegCore({
     // Fix `Overload resolution failed.` when using multi-threaded ffmpeg-core.
     // Encoded wasmURL and workerURL in the URL as a hack to fix locateFile issue.
