@@ -1,0 +1,143 @@
+{
+  "brand": {
+    "tagline": "A LITTLE ANALOGUE SOUL. A LOT OF SOUND SCIENCE.",
+    "title": "Your sound.",
+    "titleAccent": "Meow Tune.",
+    "subtitle": "Studio-grade mastering. No AI. No uploads. Just really good math.",
+    "localTitle": "100% on your device",
+    "localSubtitle": "Your music stays your music."
+  },
+  "nav": {
+    "studio": "Mastering studio",
+    "chain": "The signal chain",
+    "philosophy": "Why no AI?",
+    "howItWorks": "How it works"
+  },
+  "knob": {
+    "bass": "BASS",
+    "warmth": "WARMTH",
+    "glue": "GLUE",
+    "width": "STEREO",
+    "loudness": "VOLUME",
+    "air": "AIR",
+    "delay": "DELAY",
+    "reverb": "REVERB"
+  },
+  "knobExtents": {
+    "lean": "LEAN",
+    "full": "FULL",
+    "clean": "CLEAN",
+    "colour": "COLOUR",
+    "loose": "LOOSE",
+    "tight": "TIGHT",
+    "focused": "FOCUSED",
+    "wide": "WIDE",
+    "dynamic": "DYNAMIC",
+    "loud": "LOUD",
+    "warm": "WARM",
+    "air": "AIR",
+    "dry": "DRY",
+    "wet": "WET"
+  },
+  "profile": {
+    "universal": {
+      "name": "Universal",
+      "description": "Organic dynamic processing, balanced tonal enhancement."
+    },
+    "fire": {
+      "name": "Fire",
+      "description": "Powerful lows, clear mids, controlled impact."
+    },
+    "clarity": {
+      "name": "Clarity",
+      "description": "Crisp highs, airy feel, transparency."
+    },
+    "tape": {
+      "name": "Tape",
+      "description": "Warm tape saturation, analogue smoothness."
+    },
+    "natural": {
+      "name": "Natural",
+      "description": "Preserves original tone, subtle enhancement."
+    },
+    "cinematic": {
+      "name": "Cinematic",
+      "description": "Cinematic lows, preserved dynamics."
+    },
+    "spatial": {
+      "name": "Spatial",
+      "description": "Wide stereo field, immersive feel."
+    },
+    "punch": {
+      "name": "Punch",
+      "description": "Fast attack, definition, punch (hip-hop)."
+    },
+        "broadcast ready": {
+      "name": "Broadcast Ready",
+      "description": "Natural dynamic and tonal balance."
+    },
+    "pop polish": {
+      "name": "Pop Polish",
+      "description": "Punchy lows and midrange clarity."
+    },
+    "hip-hop punch": {
+      "name": "Hip-Hop Punch",
+      "description": "Pristine highs with slight dynamic expansion."
+    },
+    "arena rock": {
+      "name": "Arena Rock",
+      "description": "Warm saturation with analog dynamics."
+    },
+    "acoustic & folk": {
+      "name": "Acoustic & Folk",
+      "description": "Balanced dynamics and gentle compression."
+    },
+    "edm festival": {
+      "name": "EDM Festival",
+      "description": "Atmospheric reverb and enhanced stereo width."
+    },
+    "vintage tape": {
+      "name": "Vintage Tape",
+      "description": "Intense saturation and harmonic distortion."
+    },
+    "warm analog glue": {
+      "name": "Warm Analog Glue",
+      "description": "Energetic bass combined with boosted highs."
+    }
+  },
+  "controls": {
+    "profileLabel": "MASTERING PROFILE",
+    "custom": "Custom",
+    "autoAdaptive": "AUTO-ADAPTIVE ENGINE",
+    "reset": "Reset"
+  },
+  "transport": {
+    "original": "Original",
+    "master": "Master",
+    "levelMatch": "Level match"
+  },
+  "status": {
+    "ready": "Ready when you are",
+    "reading": "Reading your mix, right here",
+    "demoWarmup": "Warming up the demo session",
+    "analyzing": "Listening to the numbers",
+    "mastering": "Getting to know your mix",
+    "masterReady": "Your master is ready",
+    "exporting": "Writing your 24-bit master"
+  },
+  "export": {
+    "realDeal": "THE REAL DEAL.",
+    "format": "WAV / 24-BIT / 48 kHz",
+    "button": "Export master",
+    "exporting": "Exporting..."
+  },
+  "footer": {
+    "tagline": "A little less artificial. A little more you.",
+    "help": "A hand in the studio"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "es": "Español"
+  }
+}

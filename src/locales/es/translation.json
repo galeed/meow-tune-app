@@ -1,0 +1,143 @@
+{
+  "brand": {
+    "tagline": "UN POCO DE ALMA ANALÓGICA. MUCHA CIENCIA DEL SONIDO.",
+    "title": "Tu sonido.",
+    "titleAccent": "Meow Tune.",
+    "subtitle": "Masterización de estudio. Sin IA. Sin subidas. Solo matemáticas muy buenas.",
+    "localTitle": "100% en tu dispositivo",
+    "localSubtitle": "Tu música sigue siendo tuya."
+  },
+  "nav": {
+    "studio": "Estudio de masterización",
+    "chain": "La cadena de señal",
+    "philosophy": "¿Por qué sin IA?",
+    "howItWorks": "Cómo funciona"
+  },
+  "knob": {
+    "bass": "GRAVES",
+    "warmth": "CALIDEZ",
+    "glue": "UNIÓN",
+    "width": "ESTÉREO",
+    "loudness": "VOLUMEN",
+    "air": "AIRE",
+    "delay": "ECO",
+    "reverb": "REVERB"
+  },
+  "knobExtents": {
+    "lean": "DELGADO",
+    "full": "LLENO",
+    "clean": "LIMPIO",
+    "colour": "COLOR",
+    "loose": "SUELTO",
+    "tight": "APRETADO",
+    "focused": "ENFOCADO",
+    "wide": "AMPLIO",
+    "dynamic": "DINÁMICO",
+    "loud": "FUERTE",
+    "warm": "CÁLIDO",
+    "air": "AIRE",
+    "dry": "SECO",
+    "wet": "HÚMEDO"
+  },
+  "profile": {
+    "universal": {
+      "name": "Universal",
+      "description": "Procesamiento dinámico orgánico, mejora tonal equilibrada."
+    },
+    "fire": {
+      "name": "Fuego",
+      "description": "Bajos potentes, medios claros, impacto controlado."
+    },
+    "clarity": {
+      "name": "Claridad",
+      "description": "Agudos nítidos, sensación aérea, transparencia."
+    },
+    "tape": {
+      "name": "Cinta",
+      "description": "Saturación cálida de cinta, suavidad analógica."
+    },
+    "natural": {
+      "name": "Natural",
+      "description": "Preserva el tono original, mejora sutil."
+    },
+    "cinematic": {
+      "name": "Cinemático",
+      "description": "Bajos cinematográficos, dinámica preservada."
+    },
+    "spatial": {
+      "name": "Espacial",
+      "description": "Campo estéreo amplio, sensación envolvente."
+    },
+    "punch": {
+      "name": "Impacto",
+      "description": "Ataque rápido, definición, pegada (hip-hop)."
+    },
+        "broadcast ready": {
+      "name": "Preinstalación de radio",
+      "description": "Balance tonal y dinámico natural."
+    },
+    "pop polish": {
+      "name": "Pulido Pop",
+      "description": "Bajos contundentes y claridad en el rango medio."
+    },
+    "hip-hop punch": {
+      "name": "Golpe de Hip-Hop",
+      "description": "Agudos prístinos con una ligera expansión dinámica."
+    },
+    "arena rock": {
+      "name": "Rock de estadio",
+      "description": "Saturación cálida con dinámicas analógicas."
+    },
+    "acoustic & folk": {
+      "name": "Acústica y folk",
+      "description": "Dinámica equilibrada y compresión suave."
+    },
+    "edm festival": {
+      "name": "Festival EDM",
+      "description": "Reverb atmosférico y ancho estéreo mejorado."
+    },
+    "vintage tape": {
+      "name": "Cinta vintage",
+      "description": "Saturación intensa y distorsión armónica."
+    },
+    "warm analog glue": {
+      "name": "Analógico cálido",
+      "description": "Bajos enérgicos combinados con agudos potenciados."
+    }
+  },
+  "controls": {
+    "profileLabel": "PERFIL DE MASTERIZACIÓN",
+    "custom": "Personalizado",
+    "autoAdaptive": "MOTOR AUTOADAPTATIVO",
+    "reset": "Reiniciar"
+  },
+  "transport": {
+    "original": "Original",
+    "master": "Master",
+    "levelMatch": "Igualar nivel"
+  },
+  "status": {
+    "ready": "Listo cuando quieras",
+    "reading": "Leyendo tu mezcla, aquí mismo",
+    "demoWarmup": "Preparando la sesión de demostración",
+    "analyzing": "Escuchando los números",
+    "mastering": "Conociendo tu mezcla",
+    "masterReady": "Tu master está listo",
+    "exporting": "Escribiendo tu master de 24 bits"
+  },
+  "export": {
+    "realDeal": "LO DE VERDAD.",
+    "format": "WAV / 24 BITS / 48 kHz",
+    "button": "Exportar master",
+    "exporting": "Exportando..."
+  },
+  "footer": {
+    "tagline": "Un poco menos artificial. Un poco más tú.",
+    "help": "Una mano en el estudio"
+  },
+  "language": {
+    "label": "Idioma",
+    "en": "English",
+    "es": "Español"
+  }
+}
